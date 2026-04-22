@@ -1,0 +1,47 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-22,Laptop,4,541.27,2165.08,Lyon,PayPal
+2024-01-22,Laptop,2,600.95,1201.9,Toulouse,CB
+2024-01-22,Casque,2,104.94,209.88,Marseille,Virement
+2024-01-22,Laptop,4,173.05,692.2,Lyon,CB
+2024-01-22,Écran,5,957.57,4787.85,Lyon,Virement
+2024-01-22,Clavier,4,969.3,3877.2,Paris,PayPal
+2024-01-22,Souris,1,177.13,177.13,Lyon,PayPal
+2024-01-22,Casque,3,1014.59,3043.77,Lyon,Virement
+2024-01-22,Clavier,5,480.23,2401.15,Paris,CB
+2024-01-22,Casque,5,508.49,2542.45,Bordeaux,PayPal
+2024-01-22,Écran,4,360.37,1441.48,Paris,PayPal
+2024-01-22,Souris,5,654.31,3271.55,Paris,PayPal
+2024-01-22,Webcam,1,378.46,378.46,Nice,CB
+2024-01-22,Clavier,3,1169.11,3507.33,Paris,PayPal
+2024-01-22,Laptop,5,713.58,3567.9,Lille,Virement
+2024-01-22,Souris,5,193.5,967.5,Nice,PayPal
+2024-01-22,Disque dur,1,1130.53,1130.53,Bordeaux,CB
+2024-01-22,Webcam,1,670.24,670.24,Marseille,CB
+2024-01-22,Webcam,1,439.4,439.4,Lille,Virement
+2024-01-22,Webcam,4,499.59,1998.36,Lyon,Virement
+2024-01-22,Casque,3,947.09,2841.27,Paris,Virement
+2024-01-22,Clavier,3,140.34,421.02,Marseille,Virement
+2024-01-22,Laptop,3,282.15,846.45,Bordeaux,PayPal
+2024-01-22,Webcam,4,292.04,1168.16,Lille,Virement
+2024-01-22,Laptop,1,251.94,251.94,Paris,Virement
+2024-01-22,Casque,5,539.24,2696.2,Lille,PayPal
+2024-01-22,Casque,1,167.33,167.33,Bordeaux,PayPal
+2024-01-22,Souris,2,204.95,409.9,Lille,PayPal
+2024-01-22,Laptop,4,415.59,1662.36,Lille,Virement
+2024-01-22,Souris,2,282.06,564.12,Bordeaux,PayPal
+2024-01-22,Webcam,5,919.86,4599.3,Toulouse,PayPal
+2024-01-22,Clavier,5,845.29,4226.45,Toulouse,CB
+2024-01-22,Disque dur,4,379.08,1516.32,Lille,CB
+2024-01-22,Webcam,3,944.15,2832.45,Paris,CB
+2024-01-22,Disque dur,4,848.38,3393.52,Paris,CB
+2024-01-22,Écran,2,787.38,1574.76,Bordeaux,Virement
+2024-01-22,Laptop,2,614.34,1228.68,Lille,CB
+2024-01-22,Webcam,2,1060.51,2121.02,Nice,CB
+2024-01-22,Casque,1,1106.88,1106.88,Nice,PayPal
+2024-01-22,Webcam,1,82.37,82.37,Paris,Virement
+2024-01-22,Souris,4,337.68,1350.72,Lyon,CB
+2024-01-22,Écran,3,894.73,2684.19,Bordeaux,Virement
+2024-01-22,Laptop,3,34.8,104.4,Lyon,Virement
+2024-01-22,Disque dur,1,845.34,845.34,Lyon,Virement
+2024-01-22,Écran,2,1179.15,2358.3,Marseille,CB
+2024-01-22,Laptop,4,736.55,2946.2,Toulouse,CB

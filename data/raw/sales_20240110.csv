@@ -1,0 +1,88 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-10,Webcam,5,906.24,4531.2,Marseille,PayPal
+2024-01-10,Casque,5,376.89,1884.45,Lyon,Virement
+2024-01-10,Clavier,4,612.2,2448.8,Bordeaux,PayPal
+2024-01-10,Webcam,3,978.05,2934.15,Lyon,PayPal
+2024-01-10,Casque,3,191.72,575.16,Bordeaux,PayPal
+2024-01-10,Clavier,3,927.58,2782.74,Nice,CB
+2024-01-10,Disque dur,4,109.22,436.88,Lille,Virement
+2024-01-10,Disque dur,1,678.96,678.96,Marseille,CB
+2024-01-10,Casque,5,140.59,702.95,Nice,CB
+2024-01-10,Souris,2,266.82,533.64,Marseille,Virement
+2024-01-10,Laptop,5,381.11,1905.55,Marseille,Virement
+2024-01-10,Laptop,5,209.72,1048.6,Lyon,CB
+2024-01-10,Webcam,4,245.75,983.0,Paris,Virement
+2024-01-10,Casque,1,261.16,261.16,Toulouse,CB
+2024-01-10,Clavier,3,249.69,749.07,Nice,CB
+2024-01-10,Webcam,1,582.24,582.24,Lyon,Virement
+2024-01-10,Casque,5,681.37,3406.85,Lyon,CB
+2024-01-10,Webcam,4,179.1,716.4,Toulouse,Virement
+2024-01-10,Laptop,4,1039.21,4156.84,Lille,Virement
+2024-01-10,Disque dur,5,920.68,4603.4,Nice,CB
+2024-01-10,Disque dur,1,655.38,655.38,Lyon,Virement
+2024-01-10,Écran,5,500.51,2502.55,Paris,CB
+2024-01-10,Disque dur,2,1139.08,2278.16,Nice,PayPal
+2024-01-10,Souris,5,158.49,792.45,Paris,PayPal
+2024-01-10,Casque,1,1036.68,1036.68,Toulouse,Virement
+2024-01-10,Laptop,2,747.66,1495.32,Paris,PayPal
+2024-01-10,Clavier,2,889.78,1779.56,Nice,PayPal
+2024-01-10,Webcam,4,762.79,3051.16,Bordeaux,PayPal
+2024-01-10,Disque dur,4,944.92,3779.68,Paris,Virement
+2024-01-10,Souris,1,426.58,426.58,Nice,Virement
+2024-01-10,Laptop,1,635.27,635.27,Lyon,CB
+2024-01-10,Écran,4,829.91,3319.64,Lyon,CB
+2024-01-10,Webcam,3,933.93,2801.79,Marseille,PayPal
+2024-01-10,Disque dur,1,1160.63,1160.63,Toulouse,PayPal
+2024-01-10,Clavier,2,563.48,1126.96,Paris,PayPal
+2024-01-10,Disque dur,1,573.07,573.07,Lyon,PayPal
+2024-01-10,Disque dur,2,59.33,118.66,Bordeaux,Virement
+2024-01-10,Disque dur,2,518.65,1037.3,Lyon,CB
+2024-01-10,Laptop,5,895.55,4477.75,Lyon,CB
+2024-01-10,Casque,3,1137.41,3412.23,Lyon,PayPal
+2024-01-10,Webcam,5,998.35,4991.75,Toulouse,CB
+2024-01-10,Webcam,5,934.83,4674.15,Bordeaux,PayPal
+2024-01-10,Laptop,5,669.09,3345.45,Toulouse,Virement
+2024-01-10,Laptop,2,94.15,188.3,Paris,CB
+2024-01-10,Webcam,5,346.69,1733.45,Lille,CB
+2024-01-10,Clavier,1,225.96,225.96,Paris,CB
+2024-01-10,Laptop,5,581.22,2906.1,Lille,CB
+2024-01-10,Laptop,1,468.98,468.98,Nice,Virement
+2024-01-10,Écran,5,829.02,4145.1,Bordeaux,PayPal
+2024-01-10,Disque dur,3,950.22,2850.66,Lille,Virement
+2024-01-10,Disque dur,1,677.02,677.02,Lille,PayPal
+2024-01-10,Casque,2,1179.95,2359.9,Lille,Virement
+2024-01-10,Laptop,4,251.0,1004.0,Paris,PayPal
+2024-01-10,Clavier,5,1109.92,5549.6,Toulouse,PayPal
+2024-01-10,Webcam,4,1138.45,4553.8,Bordeaux,PayPal
+2024-01-10,Casque,5,1145.02,5725.1,Nice,Virement
+2024-01-10,Disque dur,2,54.66,109.32,Lyon,Virement
+2024-01-10,Webcam,4,811.3,3245.2,Lyon,Virement
+2024-01-10,Disque dur,5,858.75,4293.75,Lille,CB
+2024-01-10,Clavier,5,455.25,2276.25,Marseille,PayPal
+2024-01-10,Laptop,5,517.16,2585.8,Paris,Virement
+2024-01-10,Écran,4,167.53,670.12,Paris,Virement
+2024-01-10,Casque,3,971.63,2914.89,Toulouse,PayPal
+2024-01-10,Souris,3,735.18,2205.54,Toulouse,PayPal
+2024-01-10,Webcam,3,79.91,239.73,Paris,Virement
+2024-01-10,Webcam,5,672.37,3361.85,Bordeaux,Virement
+2024-01-10,Souris,3,51.28,153.84,Nice,PayPal
+2024-01-10,Casque,3,1102.91,3308.73,Lille,PayPal
+2024-01-10,Clavier,1,706.73,706.73,Marseille,Virement
+2024-01-10,Webcam,4,1108.97,4435.88,Lille,PayPal
+2024-01-10,Casque,5,753.35,3766.75,Lille,CB
+2024-01-10,Clavier,5,717.03,3585.15,Toulouse,CB
+2024-01-10,Écran,3,489.18,1467.54,Lyon,CB
+2024-01-10,Écran,2,142.55,285.1,Marseille,CB
+2024-01-10,Casque,4,804.47,3217.88,Lyon,CB
+2024-01-10,Laptop,1,77.04,77.04,Toulouse,PayPal
+2024-01-10,Écran,2,330.86,661.72,Marseille,PayPal
+2024-01-10,Casque,5,1119.69,5598.45,Lyon,Virement
+2024-01-10,Disque dur,1,619.04,619.04,Bordeaux,PayPal
+2024-01-10,Webcam,2,716.92,1433.84,Nice,PayPal
+2024-01-10,Souris,1,628.72,628.72,Bordeaux,PayPal
+2024-01-10,Casque,1,73.33,73.33,Nice,CB
+2024-01-10,Disque dur,2,292.31,584.62,Paris,Virement
+2024-01-10,Laptop,2,817.09,1634.18,Bordeaux,PayPal
+2024-01-10,Casque,2,891.11,1782.22,Bordeaux,Virement
+2024-01-10,Clavier,1,771.15,771.15,Toulouse,PayPal
+2024-01-10,Souris,2,642.39,1284.78,Lille,Virement

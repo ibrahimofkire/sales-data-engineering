@@ -1,0 +1,45 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-01,Casque,1,524.46,524.46,Paris,CB
+2024-01-01,Souris,5,292.13,1460.65,Lyon,CB
+2024-01-01,Souris,3,1198.13,3594.39,Lyon,CB
+2024-01-01,Clavier,5,161.54,807.7,Bordeaux,PayPal
+2024-01-01,Souris,4,191.59,766.36,Lyon,CB
+2024-01-01,Webcam,4,690.05,2760.2,Nice,CB
+2024-01-01,Clavier,4,370.1,1480.4,Nice,PayPal
+2024-01-01,Webcam,2,306.11,612.22,Nice,PayPal
+2024-01-01,Laptop,3,1126.28,3378.84,Lille,Virement
+2024-01-01,Souris,2,312.83,625.66,Lyon,Virement
+2024-01-01,Disque dur,5,889.83,4449.15,Lyon,PayPal
+2024-01-01,Clavier,3,943.23,2829.69,Lyon,Virement
+2024-01-01,Écran,1,847.21,847.21,Lyon,CB
+2024-01-01,Laptop,4,869.41,3477.64,Paris,CB
+2024-01-01,Clavier,5,983.54,4917.7,Lille,PayPal
+2024-01-01,Clavier,1,86.67,86.67,Toulouse,PayPal
+2024-01-01,Clavier,5,705.29,3526.45,Bordeaux,Virement
+2024-01-01,Clavier,4,927.18,3708.72,Paris,CB
+2024-01-01,Clavier,5,496.37,2481.85,Paris,PayPal
+2024-01-01,Laptop,5,524.54,2622.7,Marseille,PayPal
+2024-01-01,Clavier,1,530.77,530.77,Marseille,CB
+2024-01-01,Laptop,4,833.21,3332.84,Toulouse,PayPal
+2024-01-01,Webcam,1,720.14,720.14,Lyon,CB
+2024-01-01,Disque dur,3,139.55,418.65,Lyon,CB
+2024-01-01,Souris,4,486.61,1946.44,Marseille,PayPal
+2024-01-01,Souris,2,591.02,1182.04,Paris,PayPal
+2024-01-01,Disque dur,2,1126.84,2253.68,Toulouse,PayPal
+2024-01-01,Webcam,5,528.78,2643.9,Nice,Virement
+2024-01-01,Webcam,1,1085.16,1085.16,Paris,CB
+2024-01-01,Webcam,3,789.72,2369.16,Toulouse,PayPal
+2024-01-01,Webcam,1,468.43,468.43,Paris,CB
+2024-01-01,Casque,3,740.53,2221.59,Bordeaux,CB
+2024-01-01,Clavier,1,317.7,317.7,Nice,PayPal
+2024-01-01,Disque dur,1,928.91,928.91,Bordeaux,Virement
+2024-01-01,Écran,1,238.99,238.99,Paris,CB
+2024-01-01,Souris,3,134.6,403.8,Lyon,CB
+2024-01-01,Laptop,3,377.09,1131.27,Nice,CB
+2024-01-01,Disque dur,1,559.75,559.75,Marseille,CB
+2024-01-01,Laptop,3,453.74,1361.22,Marseille,CB
+2024-01-01,Disque dur,4,234.45,937.8,Nice,Virement
+2024-01-01,Laptop,1,93.69,93.69,Lyon,CB
+2024-01-01,Souris,3,740.12,2220.36,Marseille,CB
+2024-01-01,Disque dur,5,950.75,4753.75,Toulouse,CB
+2024-01-01,Webcam,1,970.78,970.78,Bordeaux,Virement

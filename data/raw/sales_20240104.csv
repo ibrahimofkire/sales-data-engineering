@@ -1,0 +1,44 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-04,Disque dur,3,711.64,2134.92,Bordeaux,CB
+2024-01-04,Casque,3,635.45,1906.35,Paris,Virement
+2024-01-04,Écran,1,1188.78,1188.78,Bordeaux,CB
+2024-01-04,Webcam,1,925.35,925.35,Lille,PayPal
+2024-01-04,Casque,4,1065.19,4260.76,Paris,PayPal
+2024-01-04,Casque,3,474.54,1423.62,Lille,PayPal
+2024-01-04,Souris,4,997.86,3991.44,Marseille,CB
+2024-01-04,Disque dur,1,1053.9,1053.9,Nice,CB
+2024-01-04,Écran,1,1169.89,1169.89,Toulouse,CB
+2024-01-04,Écran,1,194.07,194.07,Toulouse,CB
+2024-01-04,Laptop,2,219.24,438.48,Marseille,CB
+2024-01-04,Clavier,2,520.99,1041.98,Paris,Virement
+2024-01-04,Écran,1,684.31,684.31,Nice,Virement
+2024-01-04,Clavier,1,717.39,717.39,Marseille,CB
+2024-01-04,Écran,2,819.59,1639.18,Lille,Virement
+2024-01-04,Webcam,2,783.1,1566.2,Marseille,CB
+2024-01-04,Disque dur,1,954.84,954.84,Marseille,CB
+2024-01-04,Écran,5,964.95,4824.75,Nice,PayPal
+2024-01-04,Souris,4,1052.66,4210.64,Bordeaux,CB
+2024-01-04,Clavier,4,1152.04,4608.16,Paris,Virement
+2024-01-04,Écran,2,107.74,215.48,Marseille,Virement
+2024-01-04,Casque,5,200.74,1003.7,Bordeaux,Virement
+2024-01-04,Souris,3,839.44,2518.32,Paris,CB
+2024-01-04,Souris,4,953.1,3812.4,Lyon,PayPal
+2024-01-04,Souris,5,484.0,2420.0,Toulouse,CB
+2024-01-04,Disque dur,1,410.18,410.18,Paris,PayPal
+2024-01-04,Souris,4,793.09,3172.36,Marseille,CB
+2024-01-04,Écran,2,418.51,837.02,Lille,PayPal
+2024-01-04,Disque dur,4,605.54,2422.16,Lille,CB
+2024-01-04,Écran,4,999.32,3997.28,Bordeaux,CB
+2024-01-04,Souris,1,981.06,981.06,Lille,Virement
+2024-01-04,Laptop,5,397.1,1985.5,Lyon,Virement
+2024-01-04,Écran,4,403.11,1612.44,Marseille,PayPal
+2024-01-04,Clavier,5,82.18,410.9,Lille,PayPal
+2024-01-04,Casque,1,308.59,308.59,Lille,CB
+2024-01-04,Webcam,1,550.5,550.5,Toulouse,PayPal
+2024-01-04,Webcam,3,350.74,1052.22,Nice,CB
+2024-01-04,Webcam,1,1124.27,1124.27,Toulouse,PayPal
+2024-01-04,Casque,2,749.09,1498.18,Lille,CB
+2024-01-04,Souris,4,233.03,932.12,Lille,CB
+2024-01-04,Webcam,5,666.81,3334.05,Nice,Virement
+2024-01-04,Disque dur,1,798.4,798.4,Lyon,CB
+2024-01-04,Disque dur,5,674.55,3372.75,Lille,CB

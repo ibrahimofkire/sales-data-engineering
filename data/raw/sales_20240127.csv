@@ -1,0 +1,39 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-27,Disque dur,4,508.7,2034.8,Bordeaux,CB
+2024-01-27,Écran,3,517.4,1552.2,Toulouse,CB
+2024-01-27,Clavier,2,743.15,1486.3,Marseille,CB
+2024-01-27,Disque dur,2,315.81,631.62,Lille,PayPal
+2024-01-27,Écran,3,972.93,2918.79,Marseille,Virement
+2024-01-27,Casque,5,311.3,1556.5,Lyon,CB
+2024-01-27,Disque dur,2,812.45,1624.9,Lyon,Virement
+2024-01-27,Disque dur,1,527.75,527.75,Lyon,CB
+2024-01-27,Webcam,5,500.64,2503.2,Nice,PayPal
+2024-01-27,Clavier,3,390.98,1172.94,Marseille,PayPal
+2024-01-27,Écran,4,1038.46,4153.84,Toulouse,Virement
+2024-01-27,Laptop,3,684.02,2052.06,Lyon,Virement
+2024-01-27,Souris,3,907.83,2723.49,Nice,Virement
+2024-01-27,Webcam,4,162.47,649.88,Lille,PayPal
+2024-01-27,Souris,5,554.01,2770.05,Marseille,CB
+2024-01-27,Casque,4,62.19,248.76,Bordeaux,CB
+2024-01-27,Laptop,5,42.88,214.4,Lille,CB
+2024-01-27,Laptop,2,522.62,1045.24,Toulouse,CB
+2024-01-27,Clavier,5,557.22,2786.1,Nice,PayPal
+2024-01-27,Casque,3,25.41,76.23,Lille,Virement
+2024-01-27,Écran,4,645.38,2581.52,Paris,CB
+2024-01-27,Webcam,2,566.6,1133.2,Lille,PayPal
+2024-01-27,Clavier,5,359.7,1798.5,Paris,PayPal
+2024-01-27,Laptop,4,1155.57,4622.28,Nice,Virement
+2024-01-27,Clavier,1,639.39,639.39,Toulouse,CB
+2024-01-27,Écran,4,446.22,1784.88,Lille,CB
+2024-01-27,Souris,5,422.16,2110.8,Toulouse,CB
+2024-01-27,Souris,1,327.32,327.32,Nice,PayPal
+2024-01-27,Disque dur,1,890.45,890.45,Bordeaux,Virement
+2024-01-27,Disque dur,4,190.99,763.96,Paris,Virement
+2024-01-27,Casque,2,569.22,1138.44,Lille,Virement
+2024-01-27,Clavier,1,1014.02,1014.02,Lyon,Virement
+2024-01-27,Clavier,2,814.14,1628.28,Marseille,CB
+2024-01-27,Clavier,3,670.99,2012.97,Nice,Virement
+2024-01-27,Laptop,4,863.83,3455.32,Lille,PayPal
+2024-01-27,Souris,1,497.61,497.61,Nice,CB
+2024-01-27,Casque,1,343.27,343.27,Toulouse,PayPal
+2024-01-27,Webcam,1,92.27,92.27,Marseille,CB

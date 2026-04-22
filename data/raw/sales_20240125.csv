@@ -1,0 +1,106 @@
+date,product,quantity,price,total_amount,customer_city,payment_method
+2024-01-25,Disque dur,5,1110.18,5550.9,Toulouse,Virement
+2024-01-25,Clavier,2,366.84,733.68,Marseille,Virement
+2024-01-25,Clavier,1,655.05,655.05,Lille,CB
+2024-01-25,Webcam,4,222.55,890.2,Lyon,PayPal
+2024-01-25,Webcam,4,269.64,1078.56,Toulouse,Virement
+2024-01-25,Casque,1,210.39,210.39,Lyon,CB
+2024-01-25,Écran,5,512.24,2561.2,Lyon,Virement
+2024-01-25,Laptop,2,492.76,985.52,Toulouse,CB
+2024-01-25,Casque,4,722.94,2891.76,Lille,Virement
+2024-01-25,Casque,4,905.59,3622.36,Paris,CB
+2024-01-25,Disque dur,4,93.12,372.48,Toulouse,Virement
+2024-01-25,Casque,4,890.42,3561.68,Paris,CB
+2024-01-25,Webcam,2,602.59,1205.18,Bordeaux,Virement
+2024-01-25,Disque dur,5,43.7,218.5,Lyon,CB
+2024-01-25,Webcam,5,517.2,2586.0,Paris,PayPal
+2024-01-25,Laptop,5,510.57,2552.85,Lille,PayPal
+2024-01-25,Souris,1,1083.08,1083.08,Bordeaux,Virement
+2024-01-25,Laptop,4,1125.68,4502.72,Paris,CB
+2024-01-25,Casque,2,1038.96,2077.92,Marseille,CB
+2024-01-25,Clavier,1,628.89,628.89,Marseille,PayPal
+2024-01-25,Clavier,2,629.64,1259.28,Lille,CB
+2024-01-25,Écran,1,66.76,66.76,Nice,Virement
+2024-01-25,Casque,2,119.49,238.98,Marseille,PayPal
+2024-01-25,Disque dur,2,615.29,1230.58,Marseille,Virement
+2024-01-25,Webcam,3,1052.41,3157.23,Nice,Virement
+2024-01-25,Écran,4,882.8,3531.2,Lille,PayPal
+2024-01-25,Webcam,2,74.9,149.8,Lille,CB
+2024-01-25,Écran,4,785.36,3141.44,Lyon,PayPal
+2024-01-25,Laptop,4,314.5,1258.0,Lyon,PayPal
+2024-01-25,Souris,2,605.98,1211.96,Lille,Virement
+2024-01-25,Souris,3,1103.3,3309.9,Marseille,CB
+2024-01-25,Disque dur,4,998.34,3993.36,Toulouse,PayPal
+2024-01-25,Laptop,4,955.92,3823.68,Nice,Virement
+2024-01-25,Disque dur,3,981.87,2945.61,Paris,Virement
+2024-01-25,Clavier,4,843.22,3372.88,Lille,PayPal
+2024-01-25,Laptop,5,833.93,4169.65,Marseille,Virement
+2024-01-25,Souris,5,255.14,1275.7,Marseille,PayPal
+2024-01-25,Disque dur,5,562.32,2811.6,Nice,Virement
+2024-01-25,Disque dur,4,981.8,3927.2,Bordeaux,CB
+2024-01-25,Souris,2,871.64,1743.28,Lyon,CB
+2024-01-25,Casque,1,1062.03,1062.03,Lyon,Virement
+2024-01-25,Disque dur,1,683.76,683.76,Lyon,Virement
+2024-01-25,Clavier,5,294.22,1471.1,Lyon,PayPal
+2024-01-25,Clavier,1,292.28,292.28,Paris,Virement
+2024-01-25,Disque dur,3,642.55,1927.65,Lyon,Virement
+2024-01-25,Écran,4,1117.84,4471.36,Lyon,CB
+2024-01-25,Clavier,3,563.15,1689.45,Bordeaux,PayPal
+2024-01-25,Écran,4,926.18,3704.72,Paris,PayPal
+2024-01-25,Webcam,1,1024.26,1024.26,Marseille,PayPal
+2024-01-25,Disque dur,1,563.42,563.42,Lille,Virement
+2024-01-25,Casque,4,1169.43,4677.72,Lyon,PayPal
+2024-01-25,Webcam,2,30.96,61.92,Toulouse,PayPal
+2024-01-25,Souris,3,719.95,2159.85,Nice,CB
+2024-01-25,Écran,2,48.04,96.08,Nice,Virement
+2024-01-25,Clavier,2,447.47,894.94,Paris,Virement
+2024-01-25,Disque dur,3,386.97,1160.91,Marseille,CB
+2024-01-25,Casque,3,440.29,1320.87,Paris,PayPal
+2024-01-25,Souris,4,830.02,3320.08,Marseille,Virement
+2024-01-25,Disque dur,5,776.27,3881.35,Nice,PayPal
+2024-01-25,Clavier,3,1132.69,3398.07,Paris,CB
+2024-01-25,Clavier,4,886.68,3546.72,Nice,Virement
+2024-01-25,Disque dur,5,57.61,288.05,Nice,CB
+2024-01-25,Clavier,2,740.83,1481.66,Marseille,PayPal
+2024-01-25,Webcam,1,55.28,55.28,Bordeaux,Virement
+2024-01-25,Écran,5,398.83,1994.15,Nice,PayPal
+2024-01-25,Casque,4,1042.83,4171.32,Lille,CB
+2024-01-25,Souris,2,246.46,492.92,Bordeaux,CB
+2024-01-25,Disque dur,3,570.05,1710.15,Nice,CB
+2024-01-25,Souris,1,502.38,502.38,Toulouse,PayPal
+2024-01-25,Souris,2,749.94,1499.88,Nice,Virement
+2024-01-25,Écran,3,523.2,1569.6,Lille,CB
+2024-01-25,Écran,4,768.47,3073.88,Lyon,Virement
+2024-01-25,Disque dur,5,200.42,1002.1,Marseille,PayPal
+2024-01-25,Webcam,3,705.9,2117.7,Bordeaux,CB
+2024-01-25,Webcam,5,595.26,2976.3,Lille,Virement
+2024-01-25,Clavier,3,655.43,1966.29,Lille,Virement
+2024-01-25,Écran,5,335.64,1678.2,Lille,PayPal
+2024-01-25,Laptop,1,701.93,701.93,Paris,Virement
+2024-01-25,Disque dur,3,432.14,1296.42,Paris,Virement
+2024-01-25,Webcam,1,179.37,179.37,Paris,PayPal
+2024-01-25,Casque,5,601.6,3008.0,Nice,Virement
+2024-01-25,Écran,5,298.62,1493.1,Lille,PayPal
+2024-01-25,Webcam,4,563.45,2253.8,Toulouse,CB
+2024-01-25,Souris,4,316.4,1265.6,Toulouse,CB
+2024-01-25,Souris,4,440.27,1761.08,Bordeaux,Virement
+2024-01-25,Casque,2,1089.21,2178.42,Lille,PayPal
+2024-01-25,Clavier,5,585.07,2925.35,Lyon,Virement
+2024-01-25,Webcam,4,427.53,1710.12,Marseille,CB
+2024-01-25,Souris,3,784.68,2354.04,Toulouse,PayPal
+2024-01-25,Laptop,1,967.06,967.06,Lyon,PayPal
+2024-01-25,Clavier,5,62.15,310.75,Nice,CB
+2024-01-25,Souris,5,910.93,4554.65,Bordeaux,CB
+2024-01-25,Clavier,1,830.97,830.97,Paris,Virement
+2024-01-25,Laptop,2,1195.08,2390.16,Paris,CB
+2024-01-25,Écran,5,272.92,1364.6,Bordeaux,Virement
+2024-01-25,Souris,3,341.26,1023.78,Paris,PayPal
+2024-01-25,Casque,1,253.13,253.13,Marseille,CB
+2024-01-25,Disque dur,2,451.61,903.22,Bordeaux,PayPal
+2024-01-25,Laptop,2,82.28,164.56,Lyon,CB
+2024-01-25,Casque,2,1037.77,2075.54,Marseille,PayPal
+2024-01-25,Laptop,1,1082.94,1082.94,Lille,CB
+2024-01-25,Écran,4,185.93,743.72,Paris,PayPal
+2024-01-25,Souris,1,297.28,297.28,Paris,CB
+2024-01-25,Casque,4,427.66,1710.64,Marseille,PayPal
+2024-01-25,Écran,2,517.53,1035.06,Nice,CB
