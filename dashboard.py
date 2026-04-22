@@ -144,4 +144,4 @@ st.dataframe(df_filtered.sort_values('date', ascending=False), use_container_wid
 with st.expander("ℹ️ Métadonnées du pipeline"):
     st.write(f"**Dernière mise à jour :** {metadata['processed_date'].max()}")
     st.write(f"**Fichiers traités :** {len(metadata)}")
-    st.dataframe(metadata, use_container_width=True)
+    st.dataframe(metadata, use_container_width=True)    
